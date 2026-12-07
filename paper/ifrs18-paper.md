@@ -3,9 +3,9 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **From:** Financial Reporting
 **Date:** December 2026
-**Status:** Draft 2 for discussion
+**Status:** Draft 3 for discussion
 
-> Saher Distributors Limited is fictional. All Saher figures are Rs million, taken from the fact sheet for the year ended 30 June 2026 (R10, pp. 5–7). Figures marked *illustrative* are my own assumptions.
+> Saher Distributors Limited is fictional. All Saher figures are Rs million, taken from the fact sheet for the year ended 30 June 2026 (ICAP assignment brief, pp. 5–7). Figures marked *illustrative* are my own assumptions.
 
 ---
 
@@ -21,14 +21,16 @@
 
 ## 2. Background and status in Pakistan
 
-IAS 1 did not define operating profit. In an IASB sample of 100 companies, 61 reported an "operating profit", calculated in different ways (R5, slide 6). Investors found performance hard to compare because profit or loss statements varied in content and structure (R5, slide 7). The IASB issued IFRS 18 in April 2024 (R4; R7, p. 162). It brings in defined categories and subtotals, MPM disclosures, and new principles for grouping and splitting information (R4; IFRS 18.41–44, 47, 69, 117).
+IAS 1 did not define operating profit. In an IASB sample of 100 companies, 61 reported an "operating profit", calculated in different ways (IASB webinar slides, slide 6). Investors found performance hard to compare because profit or loss statements varied in content and structure (IASB webinar slides, slide 7). The IASB issued IFRS 18 in April 2024 (ICAP Reports of the Boards 2025, p. 162). It brings in defined categories and subtotals (IFRS 18.47, 69), MPM disclosures (IFRS 18.117) and principles for grouping and splitting information (IFRS 18.41–44).
 
 **Effective date and transition.**
 - IFRS 18 applies to annual periods beginning on or after 1 January 2027. Earlier application is permitted but must be disclosed (IFRS 18.C1).
 - It is applied retrospectively under IAS 8 (IFRS 18.C2), with a line-by-line reconciliation from IAS 1 to IFRS 18 for the comparative period (IFRS 18.C3).
 - First-year IAS 34 interim reports must show the IFRS 18 headings and subtotals (IFRS 18.C4) and reconciliations for the comparative interim periods (IFRS 18.C5).
 
-**Pakistan.** SECP's **S.R.O. 2444(I)/2025 of 12 December 2025** was made under section 510 read with section 225(1) of the Companies Act, 2017. It replaces IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027. IFRS 19 is limited to unlisted subsidiaries without public accountability (R6, p. 1), so Saher, as a listed company, applies full IFRS 18. The S.R.O. is **silent on early application** (R6, p. 1). KPMG Pakistan reports the same notification (R8, p. 12). ICAP's Accounting Standards Board consulted in Karachi, Lahore and Islamabad and recommended adoption from 1 January 2027. The ICAP Council approved this in August 2025 and recommended it to SECP (R7, pp. 162–163).
+**Pakistan.** In Pakistan, ICAP's multi-stakeholder Accounting Standards Board runs the due process for adopting an IFRS Standard and recommends it for notification, and SECP then notifies it (IFRS Foundation, Pakistan jurisdictional profile). For IFRS 18, the Board consulted in Karachi, Lahore and Islamabad and recommended adoption from 1 January 2027. The ICAP Council approved this in August 2025 and recommended the Standard to SECP (ICAP Reports of the Boards 2025, pp. 162–163). SECP's **S.R.O. 2444(I)/2025 of 12 December 2025** was made under section 510 read with section 225(1) of the Companies Act, 2017. It replaces IAS 1 with IFRS 18 for annual periods beginning on or after 1 January 2027, and limits IFRS 19 to unlisted subsidiaries without public accountability (S.R.O. 2444(I)/2025, p. 1). Saher, as a listed company, applies full IFRS 18. The S.R.O. is **silent on early application** (S.R.O. 2444(I)/2025, p. 1). KPMG Pakistan reports the same notification (KPMG Pakistan newsletter Q4 2025, p. 12).
+
+**ICAP implementation support.** ICAP has run CPD sessions on IFRS 18, including a seminar and webinar on IFRS 18 and IFRS 19 on 15 April 2026 and an IFRS 18 session on 18 September 2026 (ICAP CPD calendar). I found no written ICAP technical guidance on applying IFRS 18, so the analysis below rests on the Standard itself (see Could not verify).
 
 ---
 
@@ -56,7 +58,7 @@ Income and expenses fall into five categories: operating, investing, financing, 
 | Dividends from listed shares | 40 | Investing | Investment generating a return independently (IFRS 18.53(c), 54) |
 | Gain on disposal of delivery vehicles | 30 | Operating | Vehicles work together with Saher's other resources, so they fall outside 53(c) and into the residual (IFRS 18.52–53) |
 | Scrap sales | 100 | Operating | Residual (IFRS 18.52) |
-| WPPF and WWF | (70) | Operating | *Judgement:* the income taxes category holds only IAS 12 taxes (IFRS 18.67). Those are taxes based on taxable profits (IAS 12.2), meaning profit under the tax authority's rules on which income tax is payable (IAS 12.5). WPPF and WWF are deductible allowances in computing that taxable income (R9, ss. 60A–60B), so they are not treated as income taxes; residual (IFRS 18.52) |
+| WPPF and WWF | (70) | Operating | The income taxes category holds only IAS 12 tax (IFRS 18.67). IAS 12 taxes are based on taxable profits (IAS 12.2, 12.5), and WPPF and WWF are deductible allowances in computing taxable income (Income Tax Ordinance 2001, ss. 60A–60B, p. 112). The IFRS Interpretations Committee's tentative agenda decision says charges outside IAS 12 cannot go in the income tax line or category (IFRIC tentative agenda decision, Nov 2025). The IASB's proposed amendment would move only charges imposed as a direct substitute for income tax (IASB decisions, July 2026); WPPF and WWF are paid in addition to income tax. So they are operating (IFRS 18.52) |
 | Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable (IFRS 18.B65) |
 | Interest on running finance and term loan | (350) | Financing | Liability that involves only the raising of finance (IFRS 18.59(a), 60) |
 | Interest on lease liabilities | (60) | Financing | Lease liability is an "other" liability (IFRS 18.B53); its IFRS 16 interest is financing (IFRS 18.59(b), 61, B54(c)) |
@@ -65,7 +67,7 @@ Income and expenses fall into five categories: operating, investing, financing, 
 
 ### 4.2 Required subtotals
 
-Saher must present operating profit or loss, profit or loss before financing and income taxes, and profit or loss (IFRS 18.69–72). Gross profit and profit before tax are optional additional subtotals (IFRS 18.24), and neither is an MPM (IFRS 18.118(a), (e)). Operating profit is now a defined total of the operating category (IFRS 18.70). Labels must be faithful (IFRS 18.43), so Saher's 1,845 can no longer be called "operating profit".
+Saher must present operating profit or loss, profit or loss before financing and income taxes, and profit or loss (IFRS 18.69–72). IFRS 18.24 requires additional subtotals where they are needed for a useful structured summary. Saher should keep gross profit on that basis, because it is the subtotal its function-based layout is built around. Neither gross profit nor profit before tax is an MPM (IFRS 18.118(a), (e)). Operating profit is now a defined total of the operating category (IFRS 18.70). Labels must be faithful (IFRS 18.43), so Saher's 1,845 can no longer be called "operating profit".
 
 ### 4.3 Grouping and splitting: materiality test
 
@@ -152,7 +154,7 @@ The minimum EBITDA is 4 × finance costs of 410 = **1,640**.
 | **IFRS 18 operating profit 1,665 + 300** | **1,965** | **4.79x** | **325** | **16.5%** |
 | Profit before financing and taxes 1,920 + 300 (an MPM) | 2,220 | 5.41x | 580 | 26.1% |
 
-If the loan agreement links EBITDA to published operating profit, IFRS 18 removes 180 of headroom with no change in performance. To keep today's 505 of headroom on the 1,965 basis, the minimum must fall to 1,460 ÷ 410 = **3.56x**. The agreement is not in the fact sheet, so Treasury and legal counsel must read its definitions.
+If the loan agreement links EBITDA to published operating profit, IFRS 18 removes 180 of headroom with no change in performance. To keep today's 505 of headroom on the 1,965 basis, the minimum must fall to 1,460 ÷ 410 = **3.56x**. The agreement is not in the fact sheet, so Treasury and legal counsel must read its definitions. Those definitions also set the first covenant test on IFRS 18 figures: on a quarterly test this would be Q1 FY2028 (30 September 2027), so the amendment should be signed before then. If the lender refuses 3.56x, the fallback is a frozen-GAAP clause (option (b) in section 7).
 
 ---
 
@@ -167,7 +169,7 @@ Reported EBITDA falls by 180 and operating margin falls from 10.3% to 9.3%, both
 | Decision | Options | Recommended |
 |---|---|---|
 | **Timetable** | (a) Adopt for FY2028 and restate FY2027 as the S.R.O. requires. (b) Early adopt for FY2027; the S.R.O. is silent on this, and it would also mean restating FY2026. | **(a).** Early adoption only if SECP confirms in writing that it is allowed. |
-| **Covenant** | (a) Do nothing: 4.79x, headroom 325. (b) Frozen-GAAP clause: keeps 2,145, but EBITDA must be calculated two ways. (c) Redefine EBITDA as IFRS 18 operating profit before D&A and reset the minimum to **3.56x**. | **(c).** One figure, headroom unchanged at 505; (b) is the fallback. |
+| **Covenant** | (a) Do nothing: 4.79x, headroom 325. (b) Frozen-GAAP clause: keeps 2,145, but EBITDA must be calculated two ways. (c) Redefine EBITDA as IFRS 18 operating profit before D&A and reset the minimum to **3.56x**. | **(c).** One figure, headroom unchanged at 505. If the lender refuses, use (b). |
 | **EBITDA in briefings** | (a) Keep 2,145 as an MPM. (b) Use 1,965 under IFRS 18.118(b). (c) Use 2,220 as an MPM. | **(b).** Defined by the Standard, no MPM note, and it matches the covenant under option (c). |
 | **Adjusted PAT** | (a) Keep it as an MPM (1,039) with a note and a B141 tax method. (b) Retire it. | **(b).** It differs from profit by only 21 (2%), so the audited note and future change rules cost more than the measure adds. |
 
@@ -177,10 +179,10 @@ Reported EBITDA falls by 180 and operating margin falls from 10.3% to 9.3%, both
 
 | # | Action | Owner | By when |
 |---|---|---|---|
-| 1 | Approve the section 7 decisions; confirm with SECP that early adoption is not intended | CFO, Company Secretary | 31 Jan 2027 |
+| 1 | Approve the section 7 decisions, including adoption from FY2028 with no early application | CFO; Company Secretary records the decision | 31 Jan 2027 |
 | 2 | Brief the Audit Committee; agree the mapping and C3 approach with the external auditors | CFO | 28 Feb 2027 |
 | 3 | Put IFRS 18 category tags in the chart of accounts; re-tag July–December 2026 | Financial Controller | Live 28 Feb 2027; re-tag by 31 Mar 2027 |
-| 4 | Lender meeting on covenant option (c); signed amendment | Treasurer, legal counsel | Meeting by 31 Mar 2027; signed by 30 Jun 2027 |
+| 4 | Lender meeting on covenant option (c), with (b) as fallback; confirm the test dates; signed amendment | Treasurer, legal counsel | Meeting by 31 Mar 2027; signed by 30 Jun 2027, before the first test (Q1 FY2028 if quarterly) |
 | 5 | Audit Committee approves retiring Adjusted PAT | CFO; Audit Committee | 30 Apr 2027 |
 | 6 | Draft the IFRS 18.83 note on FY2026 data; confirm with auditors whether WPPF is an IAS 19 employee benefit | Financial Reporting Manager | 30 Apr 2027 |
 | 7 | Dry run of the new cash flow format on Q3 FY2027 data (IAS 7.18(b), 33A, 34A) | Financial Reporting Manager | 30 Apr 2027 |
@@ -191,43 +193,47 @@ Reported EBITDA falls by 180 and operating margin falls from 10.3% to 9.3%, both
 
 ## References
 
-Each source below was opened and checked on 7 December 2026. "Pinpoints used" lists every paragraph or page cited in this paper. The extract for each pinpoint is in the Appendix on the last page.
+Each source below was opened and checked on 7 December 2026. In the body, sources are cited by short title with a paragraph, page or slide, for example "IFRS 18.83" or "S.R.O. 2444(I)/2025, p. 1". The last column gives that short title. Extracts for every citation are in the Appendix on the last page.
 
-| # | Source | Author / body | Date | Pinpoints used | URL |
-|---|---|---|---|---|---|
-| R1 | *IFRS 18 Presentation and Disclosure in Financial Statements* | IFRS Foundation / IASB | Issued April 2024 | paras 4, 24, 41–44, 47, 49, 52, 53(a)–(c), 54, 59–61, 67, 69–72, 75(a)(iii), 82, 83, 117–120, 122–125, B53, B54(c), B65, B141, C1–C5, C8 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ifrs18.html |
-| R2 | *IAS 7 Statement of Cash Flows* (as amended by IFRS 18) | IFRS Foundation / IASB | 2026 issued version | paras 18(b), 20, 33A, 34A | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html |
-| R3 | *IAS 12 Income Taxes* | IFRS Foundation / IASB | 2024 issued version | paras 2, 5 | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias12.html |
-| R4 | *IFRS 18 Presentation and Disclosure in Financial Statements* — standard page | IFRS Foundation | accessed 7 Dec 2026 | "About" section (issue date, main changes, effective date) | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ |
-| R5 | *IFRS 18: Subtotals and categories* — webinar slides | IFRS Foundation | May–June 2024 | slides 6, 7 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/subtotals-and-categories-webinar-slides.pdf |
-| R6 | *S.R.O. 2444(I)/2025* | Securities and Exchange Commission of Pakistan | 12 December 2025 | p. 1 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
-| R7 | *Annual Report 2025 – Reports of the Boards* (Accounting Standards Board report) | The Institute of Chartered Accountants of Pakistan | 2025 | pp. 162–163 | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf |
-| R8 | *Accounting and sustainability reporting newsletter, Oct 2025 – Dec 2025* | KPMG in Pakistan | 2026 | p. 12 | https://assets.kpmg.com/content/dam/kpmg/pk/pdf/2026/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf |
-| R9 | *Income Tax Ordinance, 2001* (amended up to 30 June 2022) | Federal Board of Revenue, Government of Pakistan | 2022 | ss. 60A, 60B (Part IX, Deductible allowances) | https://download1.fbr.gov.pk/Docs/202412215123222278IncomeTaxOrdinanceAmendedupto30.06.2022.pdf |
-| R10 | *Agentic AI for Business, Graded Assignment 1: IFRS 18 Transition — Brief and Rubric*, v1.3 | ICAP | November 2026 | pp. 5–7 (Saher fact sheet) | provided by the course |
-
-**Citation style:** standard paragraphs are written as "IFRS 18.83" or "IAS 7.34A(a)". Documents are cited by short title and page.
+| # | Source | Author / body | Date | Pinpoints used | Short title in text | URL |
+|---|---|---|---|---|---|---|
+| 1 | *IFRS 18 Presentation and Disclosure in Financial Statements* | IFRS Foundation / IASB | Issued April 2024 | paras 4, 24, 41–44, 47, 49, 52, 53(a)–(c), 54, 59–61, 67, 69–72, 75(a)(iii), 82, 83, 117–120, 122–125, B53, B54(c), B65, B141, C1–C5, C8 | IFRS 18.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2025/issued/ifrs18.html |
+| 2 | *IAS 7 Statement of Cash Flows* (as amended by IFRS 18) | IFRS Foundation / IASB | 2026 issued version | paras 18(b), 20, 33A, 34A | IAS 7.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html |
+| 3 | *IAS 12 Income Taxes* | IFRS Foundation / IASB | 2024 issued version | paras 2, 5 | IAS 12.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias12.html |
+| 4 | *Presentation of Taxes or Other Charges that are Not Income Taxes within the Scope of IAS 12 (IFRS 18)*, tentative agenda decision | IFRS Interpretations Committee | IFRIC Update, November 2025 | Agenda decision text | IFRIC tentative agenda decision, Nov 2025 | https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/tad-and-cls/ |
+| 5 | *IASB decisions: July 2026 meeting*, "Presentation of specific tax charges in IFRS 18", and the project page | IFRS Foundation / IASB | 22 July 2026; project page as at 7 Dec 2026 | Section "Presentation of specific tax charges in IFRS 18"; project status | IASB decisions, July 2026 | https://www.ifrs.org/news-and-events/news/2026/07/iasb-decisions-july-2026/ ; https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ |
+| 6 | *IFRS 18: Subtotals and categories*, webinar slides | IFRS Foundation | May–June 2024 | slides 6, 7 | IASB webinar slides, slide [n] | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/subtotals-and-categories-webinar-slides.pdf |
+| 7 | *Use of IFRS Accounting Standards by jurisdiction: Pakistan* | IFRS Foundation | Profile updated 11 July 2024 | "Relevant jurisdictional authority" section | IFRS Foundation, Pakistan jurisdictional profile | https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/pakistan/ |
+| 8 | *S.R.O. 2444(I)/2025* | Securities and Exchange Commission of Pakistan | 12 December 2025 | p. 1 | S.R.O. 2444(I)/2025, p. 1 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
+| 9 | *Annual Report 2025 – Reports of the Boards* (Accounting Standards Board report) | The Institute of Chartered Accountants of Pakistan | 2025 | pp. 162–163 | ICAP Reports of the Boards 2025, p. [n] | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf |
+| 10 | *CPD calendar* | The Institute of Chartered Accountants of Pakistan | accessed 7 Dec 2026 | Entries dated 15-04-2026 and 18-09-2026 | ICAP CPD calendar | https://www.icap.org.pk/members/cpd |
+| 11 | *Accounting and sustainability reporting newsletter, Oct 2025 – Dec 2025* | KPMG in Pakistan | 2026 | p. 12 | KPMG Pakistan newsletter Q4 2025, p. 12 | https://assets.kpmg.com/content/dam/kpmg/pk/pdf/2026/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf |
+| 12 | *Income Tax Ordinance, 2001* (amended up to 30 June 2022) | Federal Board of Revenue, Government of Pakistan | 2022 | ss. 60A, 60B, p. 112 | Income Tax Ordinance 2001, ss. 60A–60B, p. 112 | https://download1.fbr.gov.pk/Docs/202412215123222278IncomeTaxOrdinanceAmendedupto30.06.2022.pdf |
+| 13 | *Agentic AI for Business, Graded Assignment 1: IFRS 18 Transition — Brief and Rubric*, v1.3 | ICAP | November 2026 | pp. 5–7 (Saher fact sheet) | ICAP assignment brief, pp. 5–7 | provided by the course |
 
 ## Could not verify
 
-1. **Early application in Pakistan.** The S.R.O. says nothing about it (R6, p. 1). Whether a listed company may adopt early needs confirmation from SECP or legal counsel.
-2. **"EBITDA" label for the IFRS 18.118(b) subtotal.** I found no authoritative source on whether a subtotal calculated as operating profit before D&A and IAS 36 impairments can be labelled "EBITDA" and stay outside the MPM rules. Labels must be faithful (IFRS 18.43), so confirm this with the auditors.
-3. **WPPF and WWF classification.** Treating them as operating rather than income taxes is my judgement from IAS 12.2, IAS 12.5 and the Income Tax Ordinance. I found no ICAP or SECP guidance that addresses it under IFRS 18.
-4. **Loan agreement wording.** Saher is fictional and the agreement was not provided, so the covenant effect, and whether the lender will accept 3.56x, depend on its definitions.
-5. **Tax on the vehicle gain.** The 29.8% effective rate is illustrative only.
-6. **WPPF as an IAS 19 employee benefit** for the IFRS 18.83 note, and **whether the T-bills are cash equivalents.** The T-bill point does not change the category, which is investing either way.
-7. **Split of depreciation and employee benefits by function line** — not in the fact sheet.
-8. **Third statement of financial position.** I have not confirmed whether retrospective application of IFRS 18 requires an opening statement of financial position for FY2027.
-9. **Materiality benchmark.** The 5%-of-profit-before-tax threshold in section 4.3 is a common rule of thumb, not an IFRS 18 requirement. IFRS 18.42 leaves materiality to judgement, so Saher's auditors should agree the threshold.
-10. **Webinar slide 6.** The text on the slide is hard to read in extraction. The 61-of-100 figure is clear, but the number of different definitions is not, so the paper does not state it.
+1. **Early application in Pakistan.** The S.R.O. says nothing about it. Whether a listed company may adopt early needs confirmation from SECP or legal counsel.
+2. **ICAP written guidance.** I found no ICAP technical release, circular or Q&A on applying IFRS 18, only CPD sessions. If ICAP issues guidance before FY2028, it should be read against this paper.
+3. **Non-income taxes: final position.** The Committee's November 2025 decision is tentative. The IASB's proposed amendment was expected as an exposure draft in Q4 2026, and the project page did not show it published as at 7 December 2026. The WPPF/WWF conclusion should be re-checked when the amendment is final. My view that WPPF and WWF are not a "direct substitute" for income tax is a judgement.
+4. **IAS 12.5 wording.** The IFRS website blocked automated access to IAS 12. I checked paragraph 5 against AASB 112, the Australian standard based on IAS 12 (complying with AASB 112 means complying with IAS 12), and against a World Bank training slide that cites IAS 12.2, 12.5 and 12.6. Paragraph 2 was checked on the IFRS site.
+5. **Income Tax Ordinance, page 112.** The page comes from the contents list of the 2022 FBR edition. I did not read the text of sections 60A–60B.
+6. **"EBITDA" label for the IFRS 18.118(b) subtotal.** I found no authoritative source on whether this subtotal can be labelled "EBITDA" and stay outside the MPM rules. Labels must be faithful (IFRS 18.43); confirm with the auditors.
+7. **Loan agreement wording and test dates.** Saher is fictional and the agreement was not provided. The covenant effect, the first test date and whether the lender will accept 3.56x all depend on it.
+8. **Tax on the vehicle gain.** The 29.8% effective rate is illustrative only.
+9. **WPPF as an IAS 19 employee benefit** for the IFRS 18.83 note, and **whether the T-bills are cash equivalents.** The T-bill point does not change the category.
+10. **Split of depreciation and employee benefits by function line.** Not in the fact sheet.
+11. **Third statement of financial position.** I have not confirmed whether retrospective application requires an opening statement of financial position for FY2027.
+12. **Materiality benchmark.** The 5%-of-profit-before-tax threshold is a common rule of thumb, not an IFRS 18 requirement (IFRS 18.42 leaves materiality to judgement). The auditors should agree it.
+13. **Webinar slide 6.** The 61-of-100 figure is clear on the slide, but the number of different definitions is not, so the paper does not state it.
 
 \newpage
 
 ## Appendix — Source extracts for every citation
 
-The extracts below are short summaries in my own words of what each cited paragraph or page says, checked against the source on 7 December 2026. The IFRS Standards are copyright of the IFRS Foundation, so I have not copied paragraphs word for word. Where an exact phrase matters, it is in quotation marks. To check an extract against the full wording, open the URL in the References.
+The extracts below are short summaries in my own words of what each cited paragraph or page says, checked against the source on 7 December 2026. The IFRS Standards are copyright of the IFRS Foundation, so I have not copied paragraphs word for word. Short exact phrases are in quotation marks. The numbers match the References table.
 
-### R1 — IFRS 18 Presentation and Disclosure in Financial Statements
+### 1 — IFRS 18 Presentation and Disclosure in Financial Statements
 
 | Para | Extract (summary of the source) | Used in section |
 |---|---|---|
@@ -270,7 +276,7 @@ The extracts below are short summaries in my own words of what each cited paragr
 | C5 | In the first year's interim reports, line-by-line reconciliations are disclosed for the comparative periods under IAS 34.16A(a). | 2, 3, 8 |
 | C8 | IFRS 18 supersedes IAS 1. | 1 |
 
-### R2 — IAS 7 Statement of Cash Flows (as amended by IFRS 18)
+### 2 — IAS 7 Statement of Cash Flows (as amended by IFRS 18)
 
 | Para | Extract (summary of the source) | Used in section |
 |---|---|---|
@@ -279,51 +285,71 @@ The extracts below are short summaries in my own words of what each cited paragr
 | 33A | Dividends paid are classified as financing cash flows. | 1, 4.7, 8 |
 | 34A | For an entity without a specified main business activity: interest paid is financing (34A(a)); interest and dividends received are investing (34A(b)). | 1, 4.7, 8 |
 
-### R3 — IAS 12 Income Taxes
+### 3 — IAS 12 Income Taxes
 
-| Para | Extract | Used in section |
+| Para | Extract (summary) | Used in section |
 |---|---|---|
 | 2 | For IAS 12, income taxes include all domestic and foreign taxes "which are based on taxable profits". | 4.1 |
 | 5 | Definitions: taxable profit (tax loss) is profit for a period determined under the taxation authorities' rules, on which income taxes are payable; tax expense is the total of current and deferred tax included in profit or loss. | 4.1 |
 
-### R4 — IFRS Foundation, IFRS 18 standard page
+### 4 — IFRIC tentative agenda decision, November 2025
 
 | Location | Extract (summary) | Used in section |
 |---|---|---|
-| About | IFRS 18 was issued in April 2024. It brings in two new defined subtotals (operating profit; profit before financing and income taxes), disclosure of MPMs, and new principles for aggregation and disaggregation. It is effective for annual periods beginning on or after 1 January 2027, with earlier application permitted. | 2 |
+| Agenda decision text | Applying IFRS 18, taxes or other charges that are not tax expense or income under IAS 12 may not be presented in the "income tax expense or income" line (IFRS 18.75(a)(iv)) or in the income taxes category, which holds only IAS 12 tax (IFRS 18.67). An entity may add line items or subtotals where IFRS 18.24 requires. The Committee did not add a standard-setting project. Comments were invited until 6 February 2026. | 4.1 |
 
-### R5 — IFRS Foundation, IFRS 18 webinar slides
+### 5 — IASB decisions, July 2026, and project page
+
+| Location | Extract (summary) | Used in section |
+|---|---|---|
+| "Presentation of specific tax charges in IFRS 18" | The IASB agreed to propose amending IFRS 18 so that a tax charge imposed as a direct substitute for an income tax, where legislation requires or allows a specified charge to be paid instead of income tax, is classified in the income taxes category. | 4.1 |
+| Project page | Status active. On 23 September 2026 the IASB settled the remaining aspects, including a 120-day comment period. Next milestone: exposure draft, expected Q4 2026. | 4.1, Could not verify |
+
+### 6 — IASB webinar slides, "Subtotals and categories"
 
 | Slide | Extract (summary) | Used in section |
 |---|---|---|
 | 6 | Operating profit is not defined by IFRS Accounting Standards today; of 100 companies, 61 reported an "operating profit". | 2 |
 | 7 | Investors find financial performance hard to compare because profit or loss statements vary in content and structure; IFRS 18 responds with three categories and two new subtotals. | 2 |
 
-### R6 — SECP, S.R.O. 2444(I)/2025
+### 7 — IFRS Foundation, Pakistan jurisdictional profile
+
+| Section | Extract (summary) | Used in section |
+|---|---|---|
+| Relevant jurisdictional authority | ICAP has formed a multi-stakeholder Accounting Standards Board, responsible for the due process (stakeholder outreach, consultation, awareness) for adopting an IFRS Accounting Standard and recommending standards for notification; SECP notifies them. | 2 |
+
+### 8 — SECP, S.R.O. 2444(I)/2025
 
 | Page | Extract (summary) | Used in section |
 |---|---|---|
-| p. 1 | Issued at Islamabad on 12 December 2025 under section 510 read with section 225(1) of the Companies Act, 2017, in partial modification of S.R.O. 633(I)/2014. IAS 1 is replaced by IFRS 18 and IFRS 19 for annual reporting periods beginning on or after 1 January 2027. A proviso limits IFRS 19 to unlisted subsidiaries without public accountability. File No. SMD/PRDD/Comp/(108)/2023; signed by the Secretary to the Commission. | 1, 2, 3 |
+| p. 1 | Issued at Islamabad on 12 December 2025 under section 510 read with section 225(1) of the Companies Act, 2017, partly modifying S.R.O. 633(I)/2014. IAS 1 is replaced by IFRS 18 and IFRS 19 for annual reporting periods beginning on or after 1 January 2027. A proviso limits IFRS 19 to unlisted subsidiaries without public accountability. No mention of early application. File No. SMD/PRDD/Comp/(108)/2023; signed by the Secretary to the Commission. | 1, 2, 3 |
 
-### R7 — ICAP, Annual Report 2025 – Reports of the Boards
+### 9 — ICAP, Annual Report 2025 – Reports of the Boards
 
 | Pages | Extract (summary) | Used in section |
 |---|---|---|
-| pp. 162–163 | Accounting Standards Board report: IFRS 18 was issued in April 2024. The Board held consultations in Karachi, Lahore and Islamabad and recommended adoption from 1 January 2027, aligned with the IASB date. The ICAP Council approved this in August 2025, and the Standard was recommended to SECP. | 2 |
+| pp. 162–163 | Accounting Standards Board report: IFRS 18 was issued in April 2024. The Board consulted in Karachi, Lahore and Islamabad and recommended adoption from 1 January 2027, aligned with the IASB date. The ICAP Council approved this in August 2025, and the Standard was recommended to SECP. | 2 |
 
-### R8 — KPMG in Pakistan, Accounting newsletter Q4 2025
+### 10 — ICAP CPD calendar
+
+| Entry | Extract (summary) | Used in section |
+|---|---|---|
+| 15-04-2026 | Seminar on Navigating IFRS 18 and IFRS 19 (Karachi) and webinar on IFRS 18 and IFRS 19 (online). | 2 |
+| 18-09-2026 | IFRS 18 – Presentation and Disclosure in Financial Statements (Lahore/online). | 2 |
+
+### 11 — KPMG in Pakistan, Accounting newsletter Q4 2025
 
 | Page | Extract (summary) | Used in section |
 |---|---|---|
 | p. 12 | Reports that SECP, by S.R.O. 2444(I)/2025 dated 12 December 2025, replaced IAS 1 with IFRS 18 (and IFRS 19 for unlisted subsidiaries without public accountability) for annual periods beginning on or after 1 January 2027. | 2 |
 
-### R9 — Income Tax Ordinance, 2001
+### 12 — Income Tax Ordinance, 2001
 
 | Section | Extract (summary) | Used in section |
 |---|---|---|
-| ss. 60A, 60B | Workers' Welfare Fund (s. 60A) and Workers' Participation Fund (s. 60B) are listed under Part IX, Deductible allowances, which are deducted in computing taxable income. | 4.1 |
+| ss. 60A, 60B, p. 112 | Workers' Welfare Fund (s. 60A) and Workers' Participation Fund (s. 60B) are listed in Part IX, Deductible allowances, which are deducted in computing taxable income. | 4.1 |
 
-### R10 — ICAP assignment brief (Saher fact sheet)
+### 13 — ICAP assignment brief (Saher fact sheet)
 
 | Pages | Extract (summary) | Used in section |
 |---|---|---|
