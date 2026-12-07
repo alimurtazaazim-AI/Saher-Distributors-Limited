@@ -2,7 +2,7 @@
 
 **For:** Finance team
 **Owner of this manual:** Financial Reporting Manager
-**Status:** Draft 2
+**Status:** Draft 3
 **Agrees with:** *IFRS 18 and Saher Distributors Limited* (paper, Draft 5, final)
 
 > Saher is fictional. FY2026 figures are Rs million from the fact sheet (ICAP assignment brief, pp. 5–7), as in the paper. FY2027 and quarter figures are **assumed and illustrative**; replace them with actuals.
@@ -60,8 +60,8 @@ SECP's S.R.O. 2444(I)/2025 applies IFRS 18 to annual periods beginning on or aft
 | T9a | Approve the label policy for the 1,965 measure | IR | 30 Jun 2027 | IFRS 18.118(b) |
 | T10 | Build the IAS 34 template with IFRS 18 headings, subtotals and C5 reconciliations (section 7) | FRM | 31 Jul 2027 | IFRS 18.C4, C5 |
 | T11 | Restate FY2027 and prepare its C3 reconciliation (section 4.2) | FRM | 31 Aug 2027 | IFRS 18.C2, C3 |
-| T12 | Publish the bridge from 2,145 to 1,965 in the FY2027 investor briefing | IR | Sep 2027 | — |
-| T13 | Issue the Q1 FY2028 report under IFRS 18 | FRM | Q1 FY2028 reporting deadline | IAS 34.10; IFRS 18.C4 |
+| T12 | Publish the bridge from 2,145 to 1,965 in the FY2027 investor briefing | IR | 30 Sep 2027 | — |
+| T13 | Issue the Q1 FY2028 report under IFRS 18 | FRM | 31 Oct 2027 (provisional; CS to confirm the statutory deadline) | IAS 34.10; IFRS 18.C4 |
 
 ---
 
@@ -134,7 +134,7 @@ Tags: OPR = operating, INV = investing, FIN = financing, TAX = income taxes. Sah
 | R4 | Move the share of profit of associate 75 into investing, as its own line | FRM | 15 Mar 2027 | IFRS 18.75(a)(iii) |
 | R5 | Split finance costs 410 into interest on borrowings 350 and lease interest 60, both financing | FRM | 15 Mar 2027 | IFRS 18.59–61 |
 | R6 | Insert the subtotals operating profit and profit before financing and income taxes | FRM | 15 Mar 2027 | IFRS 18.69–71 |
-| R7 | Check that profit before tax is unchanged at 1,510 | FRM | 15 Mar 2027 | IFRS 18.72 |
+| R7 | Check that profit before tax is unchanged at 1,510 | FRM | 15 Mar 2027 | IFRS 18.4 |
 
 | Line item | Category | IAS 1 | IFRS 18 |
 |---|---|---:|---:|
@@ -167,7 +167,7 @@ IFRS 18.C3 requires a line-by-line IAS 1 to IFRS 18 reconciliation for the compa
 
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
-| R8 | Close FY2027 under IAS 1 and publish | FC | Normal FY2027 timetable | — |
+| R8 | Close the FY2027 books under IAS 1 | FC | 31 Jul 2027 | — |
 | R9 | Apply steps R2–R7 to the FY2027 statement | FRM | 31 Aug 2027 | IFRS 18.C2 |
 | R10 | Prepare the C3 reconciliation in the format below | FRM | 31 Aug 2027 | IFRS 18.C3 |
 | R11 | Agree the reconciliation with the external auditors | FRM | 15 Sep 2027 | — |
@@ -209,7 +209,8 @@ Saher presents expenses by function, so it must describe the nature of each func
 | N3 | Map each cost centre to cost of sales, distribution or administrative | FRM | 15 Apr 2027 | IFRS 18.83 |
 | N4 | Confirm the FY2026 IAS 36 impairment amount (expected nil) | FC | 15 Apr 2027 | IFRS 18.83 |
 | N5 | Write a one-line description of the nature of expenses in each function line | FRM | 30 Apr 2027 | IFRS 18.82 |
-| N6 | Draft the note in the format below and check that the totals agree to the fact sheet | FRM | 30 Apr 2027 | IFRS 18.83 |
+| N6 | Draft the note in the format below | FRM | 30 Apr 2027 | IFRS 18.83 |
+| N7 | Check that the note's totals agree to the fact sheet (280 / 20 / 1,150 / 45) | FC | 30 Apr 2027 | IFRS 18.83 |
 
 **Draft note (FY2026).** The totals come from the fact sheet. The split by function is **assumed for illustration** until N1–N3 are done.
 
@@ -254,14 +255,14 @@ The note also needs the comparability statement (IFRS 18.122), a description, th
 
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
-| C1 | Change the indirect-method starting line from profit before tax to operating profit | FRM | 30 Apr 2027 | IAS 7.18(b), 20 |
-| C2 | Remove the adjustments that no longer apply: finance costs, interest and dividend income, and share of associate | FRM | 30 Apr 2027 | IAS 7.20 |
-| C3 | Move interest paid to financing activities | FRM | 30 Apr 2027 | IAS 7.34A(a) |
-| C4 | Move interest received and dividends received to investing activities | FRM | 30 Apr 2027 | IAS 7.34A(b) |
-| C5 | Keep dividends paid in financing | FRM | 30 Apr 2027 | IAS 7.33A |
-| C6 | Check that the net change in cash is unchanged | FRM | 30 Apr 2027 | — |
+| CF1 | Change the indirect-method starting line from profit before tax to operating profit | FRM | 30 Apr 2027 | IAS 7.18(b), 20 |
+| CF2 | Remove the adjustments that no longer apply: finance costs, interest and dividend income, and share of associate | FRM | 30 Apr 2027 | IAS 7.20 |
+| CF3 | Move interest paid to financing activities | FRM | 30 Apr 2027 | IAS 7.34A(a) |
+| CF4 | Move interest received and dividends received to investing activities | FRM | 30 Apr 2027 | IAS 7.34A(b) |
+| CF5 | Keep dividends paid in financing | FRM | 30 Apr 2027 | IAS 7.33A |
+| CF6 | Check that the net change in cash is unchanged | FRM | 30 Apr 2027 | — |
 
-**Starting-point bridge (FY2026):** profit before tax 1,510 + finance costs 410 − interest income 140 − dividend income 40 − share of associate 75 = **operating profit 1,665** ✓.
+**Starting-point bridge (FY2026):** 1,510 + 410 − 140 − 40 − 75 = **operating profit 1,665** ✓.
 
 **Reclassification (FY2026, matching the paper):**
 
@@ -291,9 +292,7 @@ The note also needs the comparability statement (IFRS 18.122), a description, th
 | Income tax paid (*assumed*) | (430) | (430) |
 | **Net cash from operating activities** | **1,035** | **1,255** |
 
-The difference is 220 ✓.
-
-Before IFRS 18, IAS 7 allowed a choice in classifying interest and dividends. The amendments remove that choice for entities without a specified main business activity (BDO, IFRS 18 and cash flows, table).
+Difference: 220 ✓. Before IFRS 18, IAS 7 allowed a choice in classifying interest and dividends. The amendments remove that choice for entities without a specified main business activity (BDO, IFRS 18 and cash flows, table).
 
 ---
 
@@ -303,15 +302,15 @@ Interim statements normally follow the latest annual headings (IAS 34.10); in th
 
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
-| Q1 | Rebuild the condensed statement of profit or loss template using the IFRS 18 lines in section 4.1 | FRM | 31 Jul 2027 | IFRS 18.C4 |
-| Q2 | Restate Q1 FY2027 (quarter to 30 Sep 2026) using the R2–R7 steps | FRM | 31 Aug 2027 | IFRS 18.C2 |
-| Q3 | Prepare a line-by-line reconciliation for the Q1 FY2027 comparative | FRM | 31 Aug 2027 | IFRS 18.C5 |
-| Q4 | Rebuild the condensed cash flow statement template following section 6 | FRM | 31 Jul 2027 | IAS 7.18(b), 34A |
-| Q5 | If any MPM exists after P2, add the MPM disclosures | FRM | 31 Aug 2027 | IAS 34.16A(m) |
-| Q6 | Restate and reconcile the Q2 FY2027 comparative (quarter to 31 Dec 2026) | FRM | 30 Nov 2027 | IFRS 18.C5 |
-| Q7 | Restate and reconcile the Q3 FY2027 comparative (quarter to 31 Mar 2027) | FRM | 29 Feb 2028 | IFRS 18.C5 |
+| QR1 | Rebuild the condensed statement of profit or loss template using the IFRS 18 lines in section 4.1 | FRM | 31 Jul 2027 | IFRS 18.C4 |
+| QR2 | Restate Q1 FY2027 (quarter to 30 Sep 2026) using steps R2–R7 | FRM | 31 Aug 2027 | IFRS 18.C2 |
+| QR3 | Prepare a line-by-line reconciliation for the Q1 FY2027 comparative | FRM | 31 Aug 2027 | IFRS 18.C5 |
+| QR4 | Rebuild the condensed cash flow statement template following section 6 | FRM | 31 Jul 2027 | IAS 7.18(b), 34A |
+| QR5 | If step P2 finds an MPM, add the MPM disclosures | FRM | 31 Aug 2027 | IAS 34.16A(m) |
+| QR6 | Restate and reconcile the Q2 FY2027 comparative (quarter to 31 Dec 2026) | FRM | 30 Nov 2027 | IFRS 18.C5 |
+| QR7 | Restate and reconcile the Q3 FY2027 comparative (quarter to 31 Mar 2027) | FRM | 29 Feb 2028 | IFRS 18.C5 |
 
-**Worked Q3 reconciliation: Q1 FY2027 (*assumed figures*).**
+**Worked QR3 reconciliation: Q1 FY2027 (*assumed figures*).**
 
 | Line | As previously reported | IFRS 18 |
 |---|---:|---:|
@@ -331,7 +330,7 @@ Interim statements normally follow the latest annual headings (IAS 34.10); in th
 | Finance costs (borrowings 90, leases 15) | (105) | (105) |
 | **Profit before tax** | **385** | **385** |
 
-Operating profit falls by 45 (interest 35 + dividends 10). Profit before tax is unchanged: 425 + 65 − 105 = 385 ✓.
+Check: 425 + 65 − 105 = 385 ✓; operating profit falls by 45.
 
 ---
 
@@ -359,10 +358,10 @@ Operating profit falls by 45 (interest 35 + dividends 10). Profit before tax is 
 | 3 | Every income and expense account tagged (M4, M8) | FC | ☐ |
 | 4 | FY2026 totals agree: 1,665 / 255 / (410) / 1,510 (M6, R7) | FRM | ☐ |
 | 5 | FY2027 C3 reconciliation adds back to profit before tax (R10) | FRM | ☐ |
-| 6 | Specified expenses note agrees to 280 / 20 / 1,150 / 45, with nature descriptions (N5, N6) | FRM | ☐ |
+| 6 | Specified expenses note agrees to 280 / 20 / 1,150 / 45, with nature descriptions (N5–N7) | FRM | ☐ |
 | 7 | MPM test recorded for every investor measure (P2) | FRM | ☐ |
-| 8 | Cash flow restated; net change in cash unchanged (C1–C6) | FRM | ☐ |
-| 9 | Q1 FY2028 template and C5 reconciliations ready (Q1–Q7) | FRM | ☐ |
+| 8 | Cash flow restated; net change in cash unchanged (CF1–CF6) | FRM | ☐ |
+| 9 | Q1 FY2028 template and C5 reconciliations ready (QR1–QR7) | FRM | ☐ |
 | 10 | Covenant amendment signed before the first IFRS 18 test (T9) | TR | ☐ |
 | 11 | Investor bridge published (T12) | IR | ☐ |
 | 12 | Auditors agree the mapping, C3 reconciliation and notes (T2a) | CFO | ☐ |
@@ -409,7 +408,7 @@ All sources were opened and checked on 7 December 2026, apart from those listed 
 4. **Specified main business activity.** This awaits management's memo (step M1).
 5. **Pre-IFRS 18 IAS 7 wording.** The old paragraphs are behind the IFRS subscription wall, so the earlier choice is cited from BDO.
 6. **Loan agreement terms and test dates.** These are not provided; steps V1–V4 depend on them.
-7. **Q1 FY2028 reporting deadline.** I have not checked the statutory filing deadline for quarterly reports under the Companies Act, 2017; the Company Secretary should confirm it for step T13.
+7. **Q1 FY2028 reporting deadline.** The 31 October 2027 date in step T13 is provisional. I have not checked the statutory filing deadline for quarterly reports under the Companies Act, 2017; the Company Secretary should confirm it.
 8. **Third statement of financial position.** I have not confirmed whether retrospective application requires an opening statement of financial position; confirm with the auditors at step T2.
 
 \newpage
