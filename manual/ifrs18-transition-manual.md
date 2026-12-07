@@ -2,33 +2,27 @@
 
 **For:** Finance team
 **Owner of this manual:** Financial Reporting Manager
-**Status:** Draft 3
+**Status:** Draft 4 (after independent review)
 **Agrees with:** *IFRS 18 and Saher Distributors Limited* (paper, Draft 5, final)
 
 > Saher is fictional. FY2026 figures are Rs million from the fact sheet (ICAP assignment brief, pp. 5–7), as in the paper. FY2027 and quarter figures are **assumed and illustrative**; replace them with actuals.
 
 ---
 
-## 0. How to use this manual
+## 1. How to use this manual
 
 Each step is one action with one owner, a deadline and the rule it applies. Work in section order and tick the checklist in section 9. No prior knowledge of IFRS 18 is needed.
 
-**Assumed decisions** (the paper's section 7). If a decision differs, the FRM updates the steps listed.
+**Assumed decisions** (the paper's section 7). If one differs, the FRM updates the affected steps.
 
-| Decision | Assumed outcome | Steps affected if it changes |
-|---|---|---|
-| Timetable | First IFRS 18 year FY2028; FY2027 restated; no early application | Section 2 |
-| Covenant | Redefine EBITDA as operating profit before depreciation, amortisation and impairments, with 3.56x as the opening negotiating position; frozen-GAAP clause as fallback | Section 8 |
-| Investor measure | Report 1,965 (FY2026 basis) labelled "operating profit before depreciation, amortisation and impairments" | 5.2, 8 |
-| Adjusted PAT | Retired (recommended; Audit Committee approves at T6) | 5.2 |
+| Decision | Assumed outcome |
+|---|---|
+| Timetable | First IFRS 18 year FY2028; FY2027 restated; no early application |
+| Covenant | IFRS 18.118(b) subtotal as covenant EBITDA, 3.56x opening position; frozen-GAAP fallback |
+| Investor measure | 1,965 (FY2026) under the IFRS 18.118(b) label |
+| Adjusted PAT | Retired (recommended; Audit Committee approves at T6) |
 
 **Owners:** CFO = Chief Financial Officer; FC = Financial Controller; FRM = Financial Reporting Manager; TR = Treasurer; IR = Head of Investor Relations; CS = Company Secretary; TAX = tax counsel.
-
----
-
-## 1. What changes, in brief
-
-IFRS 18 replaces IAS 1 (IFRS 18.C8) without changing measurement (IFRS 18.4). It adds five categories (IFRS 18.47) and required subtotals (IFRS 18.69). On FY2026 figures, operating profit falls from 1,845 to 1,665, profit before financing and income taxes is 1,920, and profit before tax stays at 1,510.
 
 ---
 
@@ -61,6 +55,7 @@ SECP's S.R.O. 2444(I)/2025 applies IFRS 18 to annual periods beginning on or aft
 | T10 | Build the IAS 34 template with IFRS 18 headings, subtotals and C5 reconciliations (section 7) | FRM | 31 Jul 2027 | IFRS 18.C4, C5 |
 | T11 | Restate FY2027 and prepare its C3 reconciliation (section 4.2) | FRM | 31 Aug 2027 | IFRS 18.C2, C3 |
 | T12 | Publish the bridge from 2,145 to 1,965 in the FY2027 investor briefing | IR | 30 Sep 2027 | — |
+| T12a | Confirm the statutory filing deadline for quarterly reports | CS | 30 Jun 2027 | — |
 | T13 | Issue the Q1 FY2028 report under IFRS 18 | FRM | 31 Oct 2027 (provisional; CS to confirm the statutory deadline) | IAS 34.10; IFRS 18.C4 |
 
 ---
@@ -73,13 +68,13 @@ SECP's S.R.O. 2444(I)/2025 applies IFRS 18 to annual periods beginning on or aft
 |---|---|---|---|---|
 | M1 | Write a one-page memo assessing specified main business activities. Revenue of 18,000 comes from selling goods; investment income of 180 is 1% of revenue | FRM | 15 Apr 2027 | IFRS 18.49 |
 | M1a | Sign the memo | CFO | 30 Apr 2027 | IFRS 18.49 |
-| M2 | Get tax counsel's written view on whether WWF or WPPF is an IAS 12 income tax | TAX | 30 Apr 2027 | IFRS 18.67; IAS 12.2 |
+| M2 | Get tax counsel's written view on whether WWF is an IAS 12 income tax, and confirmation that WPPF (a workers' profit-sharing plan) is not | TAX | 30 Apr 2027 | IFRS 18.67; IAS 12.2 |
 
 If M1 finds a specified main business activity, stop and refer to the CFO: the 180 would move into operating profit. If M2 finds WWF is an income tax, retag it TAX.
 
 ### 3.2 Mapping table
 
-Each ledger account takes one tag.
+Each ledger account takes one tag. OPR, INV, FIN and TAX are Saher's internal ledger tags for the IFRS 18 categories, not IFRS terms; Saher has no discontinued operations.
 
 | Component (current line) | FY2026 Rs m | Tag | IFRS 18 line | Rule |
 |---|---:|---|---|---|
@@ -112,7 +107,7 @@ Tags: OPR = operating, INV = investing, FIN = financing, TAX = income taxes. Sah
 | M8 | Tag any new account using the decision rule below | FC | When the account is opened | IFRS 18.47 |
 | M9 | Approve each new tag | FRM | Within 5 working days of M8 | — |
 
-**Decision rule for an account not in the table.** Ask the questions in order and stop at the first "yes":
+**Decision rule for an account not in the table.** This is a screening aid. For each new tag, M8 records the underlying asset or liability and the paragraph applied. Ask in order and stop at the first "yes":
 
 1. Is it tax under IAS 12, a tax based on taxable profits? → **TAX** (IFRS 18.67; IAS 12.2)
 2. Does it come from an associate or joint venture, from cash and cash equivalents, or from an asset that earns a return individually and largely independently of Saher's other resources? → **INV** (IFRS 18.53)
@@ -128,13 +123,12 @@ Tags: OPR = operating, INV = investing, FIN = financing, TAX = income taxes. Sah
 
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
-| R1 | Take the FY2026 IAS 1 statement as published | FRM | 15 Mar 2027 | — |
-| R2 | Move interest income 140 and dividend income 40 out of "Other income" into investing | FRM | 15 Mar 2027 | IFRS 18.53 |
-| R3 | Show scrap sales 100 and the vehicle gain 30 as separate operating lines | FRM | 15 Mar 2027 | IFRS 18.42 |
-| R4 | Move the share of profit of associate 75 into investing, as its own line | FRM | 15 Mar 2027 | IFRS 18.75(a)(iii) |
-| R5 | Split finance costs 410 into interest on borrowings 350 and lease interest 60, both financing | FRM | 15 Mar 2027 | IFRS 18.59–61 |
-| R6 | Insert the subtotals operating profit and profit before financing and income taxes | FRM | 15 Mar 2027 | IFRS 18.69–71 |
-| R7 | Check that profit before tax is unchanged at 1,510 | FRM | 15 Mar 2027 | IFRS 18.4 |
+| R1 | Move interest income 140 and dividend income 40 out of "Other income" into investing | FRM | 15 Mar 2027 | IFRS 18.53 |
+| R2 | Show scrap sales 100 and the vehicle gain 30 as separate operating lines | FRM | 15 Mar 2027 | IFRS 18.42 |
+| R3 | Move the share of profit of associate 75 into investing, as its own line | FRM | 15 Mar 2027 | IFRS 18.75(a)(iii) |
+| R4 | Split finance costs 410 into interest on borrowings 350 and lease interest 60, both financing | FRM | 15 Mar 2027 | IFRS 18.59–61 |
+| R5 | Insert the subtotals operating profit and profit before financing and income taxes | FRM | 15 Mar 2027 | IFRS 18.69–71 |
+| R6 | Check that profit before tax is unchanged at 1,510 | FRM | 15 Mar 2027 | IFRS 18.4 |
 
 | Line item | Category | IAS 1 | IFRS 18 |
 |---|---|---:|---:|
@@ -163,14 +157,14 @@ Tags: OPR = operating, INV = investing, FIN = financing, TAX = income taxes. Sah
 
 ### 4.2 Comparative year FY2027 and the C3 reconciliation (assumed figures)
 
-IFRS 18.C3 requires a line-by-line IAS 1 to IFRS 18 reconciliation for the comparative year. The FY2027 figures below are **assumed**; apply R1–R7 to actual figures when the year closes.
+IFRS 18.C3 requires a line-by-line IAS 1 to IFRS 18 reconciliation for the comparative year. The FY2027 figures below are **teaching assumptions, not Saher data or forecasts**: revenue +10% on FY2026, cost of sales at FY2026's 80%, other lines set for illustration. Apply R1–R6 to actual figures when the year closes.
 
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
-| R8 | Close the FY2027 books under IAS 1 | FC | 31 Jul 2027 | — |
-| R9 | Apply steps R2–R7 to the FY2027 statement | FRM | 31 Aug 2027 | IFRS 18.C2 |
-| R10 | Prepare the C3 reconciliation in the format below | FRM | 31 Aug 2027 | IFRS 18.C3 |
-| R11 | Agree the reconciliation with the external auditors | FRM | 15 Sep 2027 | — |
+| R7 | Close the FY2027 books under IAS 1 | FC | 31 Jul 2027 | — |
+| R8 | Apply steps R1–R6 to the FY2027 statement | FRM | 31 Aug 2027 | IFRS 18.C2 |
+| R9 | Prepare the C3 reconciliation in the format below | FRM | 31 Aug 2027 | IFRS 18.C3 |
+| R10 | Agree the reconciliation with the external auditors | FRM | 15 Sep 2027 | — |
 
 | IAS 1 line (FY2027, assumed) | As previously presented | Reclassified | IFRS 18 line | IFRS 18 amount |
 |---|---:|---:|---|---:|
@@ -206,6 +200,7 @@ Saher presents expenses by function, so it must describe the nature of each func
 |---|---|---|---|---|
 | N1 | Extract depreciation by cost centre from the fixed asset register | FC | 31 Mar 2027 | IFRS 18.83 |
 | N2 | Extract employee benefits by cost centre from payroll | FC | 31 Mar 2027 | IFRS 18.83 |
+| N2a | Confirm with the auditors whether WPPF (70) counts as an IAS 19 employee benefit and so belongs in the employee benefits total | FC | 15 Apr 2027 | IFRS 18.83 |
 | N3 | Map each cost centre to cost of sales, distribution or administrative | FRM | 15 Apr 2027 | IFRS 18.83 |
 | N4 | Confirm the FY2026 IAS 36 impairment amount (expected nil) | FC | 15 Apr 2027 | IFRS 18.83 |
 | N5 | Write a one-line description of the nature of expenses in each function line | FRM | 30 Apr 2027 | IFRS 18.82 |
@@ -220,16 +215,13 @@ Saher presents expenses by function, so it must describe the nature of each func
 | Amortisation | 20 | — | — | 20 |
 | Employee benefits | 1,150 | 350 | 500 | 300 |
 | Inventory write-downs | 45 | 45 | — | — |
-| IAS 36 impairment losses | nil (to confirm) | — | — | — |
+| IAS 36 impairment losses | not in the fact sheet: confirm nil (N4) | — | — | — |
 
 **Nature descriptions (N5):** cost of sales: purchases, freight-in, warehousing, write-downs; distribution: fleet, sales staff, vehicle depreciation; administrative: head office staff, rent, IT, software amortisation.
 
 ### 5.2 Management-defined performance measures note
 
-An MPM is defined in IFRS 18.117 (see Glossary). Under the assumed decisions:
-
-- The investor measure is 1,965 on the FY2026 basis, labelled "operating profit before depreciation, amortisation and impairments". That is the subtotal listed in IFRS 18.118(b), so it is **not** an MPM.
-- Adjusted PAT is retired, so it is **not** an MPM either.
+An MPM is a public subtotal giving management's view of performance and not listed in IFRS 18.118 (IFRS 18.117). Under the assumed decisions, the 1,965 measure is the IFRS 18.118(b) subtotal and Adjusted PAT is retired, so **neither is an MPM**.
 
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
@@ -238,7 +230,7 @@ An MPM is defined in IFRS 18.117 (see Glossary). Under the assumed decisions:
 | P3 | If none is an MPM, file the P2 record as audit evidence | FRM | 31 May 2027 | IFRS 18.122 |
 | P4 | If any is an MPM, prepare the single note in the format below | FRM | 31 Jul 2027 | IFRS 18.122–123 |
 
-**Fallback format (only if the Audit Committee keeps Adjusted PAT).** Figures are FY2026 and match the paper.
+**Fallback (only if Adjusted PAT is kept; FY2026, as in the paper):**
 
 | Adjusted PAT reconciliation | Rs m |
 |---|---:|
@@ -247,7 +239,7 @@ An MPM is defined in IFRS 18.117 (see Glossary). Under the assumed decisions:
 | Tax effect of the gain at the effective rate of 29.8% (*illustrative*) | 9 |
 | **Adjusted profit after tax** | **1,039** |
 
-The note also needs the comparability statement (IFRS 18.122), a description, the calculation and the tax-effect method (IFRS 18.123, B141).
+Complete the note with: (1) the statement that the measure is management's view and not necessarily comparable (IFRS 18.122); (2) what it shows and why it is useful; (3) how it is calculated; (4) the reconciliation above; (5) tax effect 9 and NCI effect nil (Saher has no NCI); (6) the tax-effect method (IFRS 18.123, B141).
 
 ---
 
@@ -262,9 +254,9 @@ The note also needs the comparability statement (IFRS 18.122), a description, th
 | CF5 | Keep dividends paid in financing | FRM | 30 Apr 2027 | IAS 7.33A |
 | CF6 | Check that the net change in cash is unchanged | FRM | 30 Apr 2027 | — |
 
-**Starting-point bridge (FY2026):** 1,510 + 410 − 140 − 40 − 75 = **operating profit 1,665** ✓.
+**Profit-or-loss bridge to the new starting line (FY2026):** 1,510 + 410 − 140 − 40 − 75 = **operating profit 1,665** ✓.
 
-**Reclassification (FY2026, matching the paper):**
+**Cash flow classification bridge (FY2026, matching the paper).** The 220 here is a cash effect and differs from the 180 change in operating profit:
 
 | Cash flow | Today (Saher's current policy) | Under IFRS 18 | Effect on operating cash flow |
 |---|---|---|---:|
@@ -274,7 +266,7 @@ The note also needs the comparability statement (IFRS 18.122), a description, th
 | Dividends paid 300 | Financing | Financing | — |
 | **Net** | | | **+220** |
 
-**Restated operating section (FY2026).** Working capital change (250) and income tax paid (430) are *assumed*; all other figures are from the fact sheet.
+**Restated operating section (FY2026);** working capital (250) and tax paid (430) are *assumed*:
 
 | | Today (from PBT) | IFRS 18 (from operating profit) |
 |---|---:|---:|
@@ -303,12 +295,20 @@ Interim statements normally follow the latest annual headings (IAS 34.10); in th
 | Step | Action | Owner | By | Rule |
 |---|---|---|---|---|
 | QR1 | Rebuild the condensed statement of profit or loss template using the IFRS 18 lines in section 4.1 | FRM | 31 Jul 2027 | IFRS 18.C4 |
-| QR2 | Restate Q1 FY2027 (quarter to 30 Sep 2026) using steps R2–R7 | FRM | 31 Aug 2027 | IFRS 18.C2 |
-| QR3 | Prepare a line-by-line reconciliation for the Q1 FY2027 comparative | FRM | 31 Aug 2027 | IFRS 18.C5 |
+| QR2 | Restate Q1 FY2027 (quarter to 30 Sep 2026) using steps R1–R6 | FRM | 31 Aug 2027 | IFRS 18.C2 |
+| QR3 | Prepare line-by-line reconciliations for every comparative period in the matrix below | FRM | 31 Aug 2027 | IFRS 18.C5 |
 | QR4 | Rebuild the condensed cash flow statement template following section 6 | FRM | 31 Jul 2027 | IAS 7.18(b), 34A |
 | QR5 | If step P2 finds an MPM, add the MPM disclosures | FRM | 31 Aug 2027 | IAS 34.16A(m) |
-| QR6 | Restate and reconcile the Q2 FY2027 comparative (quarter to 31 Dec 2026) | FRM | 30 Nov 2027 | IFRS 18.C5 |
-| QR7 | Restate and reconcile the Q3 FY2027 comparative (quarter to 31 Mar 2027) | FRM | 29 Feb 2028 | IFRS 18.C5 |
+| QR6 | Restate and reconcile the Q2 FY2027 three-month and six-month comparatives | FRM | 30 Nov 2027 | IFRS 18.C5 |
+| QR7 | Restate and reconcile the Q3 FY2027 three-month and nine-month comparatives | FRM | 29 Feb 2028 | IFRS 18.C5 |
+
+**Reporting matrix.** C5 covers the comparative periods for both the current quarter and the year to date (IFRS 18.C5).
+
+| FY2028 report | Comparative quarter | Comparative year to date |
+|---|---|---|
+| Q1 (to 30 Sep 2027) | Q1 FY2027 | same (3 months) |
+| Q2 (to 31 Dec 2027) | Q2 FY2027 | 6 months to 31 Dec 2026 |
+| Q3 (to 31 Mar 2028) | Q3 FY2027 | 9 months to 31 Mar 2027 |
 
 **Worked QR3 reconciliation: Q1 FY2027 (*assumed figures*).**
 
@@ -329,6 +329,8 @@ Interim statements normally follow the latest annual headings (IAS 34.10); in th
 | **Profit before financing and income taxes** | — | **490** |
 | Finance costs (borrowings 90, leases 15) | (105) | (105) |
 | **Profit before tax** | **385** | **385** |
+| Taxation | (115) | (115) |
+| **Profit for the period** | **270** | **270** |
 
 Check: 425 + 65 − 105 = 385 ✓; operating profit falls by 45.
 
@@ -341,11 +343,11 @@ Check: 425 + 65 − 105 = 385 ✓; operating profit falls by 45.
 | V1 | Obtain the signed facility agreement | TR | 15 Feb 2027 | — |
 | V1a | Extract the definitions of EBITDA and finance costs, and the test dates | TR | 28 Feb 2027 | — |
 | V2 | Recalculate cover on FY2026 under the agreement's own definitions | TR | 15 Mar 2027 | — |
-| V3 | Propose to the lender: covenant EBITDA = operating profit before depreciation, amortisation and impairments, with 3.56x as the opening position | TR | 31 Mar 2027 | IFRS 18.118(b) |
+| V3 | Propose to the lender the IFRS 18.118(b) subtotal as covenant EBITDA, with 3.56x as the opening position (1,965 − 505 headroom = 1,460; 1,460 ÷ 410) | TR | 31 Mar 2027 | IFRS 18.118(b) |
 | V4 | If the lender refuses, negotiate a frozen-GAAP clause | TR | 30 Jun 2027 | — |
-| V5 | Draft the investor bridge from 2,145 to 1,965 (180 of interest and dividend income moved to investing) | IR | 31 Aug 2027 | IFRS 18.53 |
+| V5 | Draft the investor bridge from 2,145 (an MPM) to 1,965 (not an MPM): the 180 is interest and dividend income now in investing | IR | 31 Aug 2027 | IFRS 18.53, 118(b) |
 
-**FY2026 (as in the paper):** cover 5.23x → 4.79x; headroom 505 → 325; 3.56x keeps 505 of headroom; 5.61x if finance costs exclude lease interest.
+FY2026, as in the paper: cover 5.23x → 4.79x; 5.61x if finance costs exclude lease interest.
 
 ---
 
@@ -353,18 +355,14 @@ Check: 425 + 65 − 105 = 385 ✓; operating profit falls by 45.
 
 | # | Check | Owner | Done |
 |---|---|---|---|
-| 1 | Paper's section 7 decisions approved and minuted (T1, T1a) | CFO | ☐ |
-| 2 | M1 memo signed; M2 tax view received | FRM | ☐ |
-| 3 | Every income and expense account tagged (M4, M8) | FC | ☐ |
-| 4 | FY2026 totals agree: 1,665 / 255 / (410) / 1,510 (M6, R7) | FRM | ☐ |
-| 5 | FY2027 C3 reconciliation adds back to profit before tax (R10) | FRM | ☐ |
-| 6 | Specified expenses note agrees to 280 / 20 / 1,150 / 45, with nature descriptions (N5–N7) | FRM | ☐ |
-| 7 | MPM test recorded for every investor measure (P2) | FRM | ☐ |
-| 8 | Cash flow restated; net change in cash unchanged (CF1–CF6) | FRM | ☐ |
-| 9 | Q1 FY2028 template and C5 reconciliations ready (QR1–QR7) | FRM | ☐ |
-| 10 | Covenant amendment signed before the first IFRS 18 test (T9) | TR | ☐ |
-| 11 | Investor bridge published (T12) | IR | ☐ |
-| 12 | Auditors agree the mapping, C3 reconciliation and notes (T2a) | CFO | ☐ |
+| 1 | Decisions approved and minuted (T1, T1a); M1 and M2 complete | CFO | ☐ |
+| 2 | All accounts tagged; FY2026 totals 1,665 / 255 / (410) / 1,510 agree (M4–M9, R6) | FRM | ☐ |
+| 3 | FY2027 C3 reconciliation adds back to profit before tax (R9) | FRM | ☐ |
+| 4 | Specified expenses note agrees to 280 / 20 / 1,150 / 45 (N1–N7) | FC | ☐ |
+| 5 | MPM test recorded (P2) | FRM | ☐ |
+| 6 | Cash flow restated; net change in cash unchanged (CF1–CF6) | FRM | ☐ |
+| 7 | Q1 FY2028 template and all C5 reconciliations ready (QR1–QR7) | FRM | ☐ |
+| 8 | Covenant signed (T9); bridge published (T12); auditors agree (T2a) | CFO | ☐ |
 
 ---
 
@@ -372,15 +370,11 @@ Check: 425 + 65 − 105 = 385 ✓; operating profit falls by 45.
 
 | Term | Meaning |
 |---|---|
-| Category | Operating, investing, financing, income taxes or discontinued operations (IFRS 18.47) |
 | Operating profit | Total of the operating (residual) category (IFRS 18.52, 70); FY2026: 1,665 |
 | Profit before financing and income taxes | Operating profit plus investing (IFRS 18.71); FY2026: 1,920 |
-| Specified main business activity | Investing in assets or financing customers as a main business; Saher has neither (IFRS 18.49) |
-| Specified expenses note | Single note of depreciation, amortisation, employee benefits, impairments and inventory write-downs by line (IFRS 18.83) |
-| MPM | Public subtotal giving management's view of performance, not listed in IFRS 18.118 (IFRS 18.117) |
-| Operating profit before depreciation, amortisation and impairments | IFRS 18.118(b) subtotal, not an MPM; FY2026: 1,965 |
+| MPM | Management-defined performance measure (IFRS 18.117) |
+| Operating profit before depreciation, amortisation and impairments (within the scope of IAS 36) | IFRS 18.118(b) subtotal, not an MPM; FY2026: 1,965 |
 | Adjusted PAT | Profit excluding the vehicle gain net of tax; FY2026 illustrative 1,039; recommended for retirement |
-| C3 / C5 reconciliation | Line-by-line IAS 1 to IFRS 18 reconciliation for the comparative year / interim periods (IFRS 18.C3, C5) |
 | Frozen-GAAP clause | Loan term keeping covenant calculations on the accounting rules in force when the loan was signed |
 
 ---
@@ -396,7 +390,7 @@ All sources were opened and checked on 7 December 2026, apart from those listed 
 | 3 | *IAS 34 Interim Financial Reporting* (as amended by IFRS 18) | IFRS Foundation / IASB | 2026 issued version | paras 10, 16A(m) | IAS 34.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias34.html |
 | 4 | *IAS 12 Income Taxes* | IFRS Foundation / IASB | 2024 issued version | para 2 | IAS 12.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias12.html |
 | 5 | *S.R.O. 2444(I)/2025* | Securities and Exchange Commission of Pakistan | 12 December 2025 | p. 1 | S.R.O. 2444(I)/2025, p. 1 | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
-| 6 | *How will IFRS 18 impact the classification of interest and dividends in your statement of cash flows* | BDO Australia | accessed 7 Dec 2026 | Classification table | BDO, IFRS 18 and cash flows, table | https://www.bdo.com.au/en-au/blogs/corporate-reporting/how-will-ifrs-18-impact-the-classification-of-interest-and-dividends-in-your-statement-of-cash-flows |
+| 6 | *How will IFRS 18 impact the classification of interest and dividends in your statement of cash flows* (secondary source) | BDO Australia | accessed 7 Dec 2026 | Classification table | BDO, IFRS 18 and cash flows, table | https://www.bdo.com.au/en-au/blogs/corporate-reporting/how-will-ifrs-18-impact-the-classification-of-interest-and-dividends-in-your-statement-of-cash-flows |
 | 7 | *IFRS 18 and Saher Distributors Limited* (paper, Draft 5) | Saher Financial Reporting | December 2026 | sections 4.3, 4.4, 5, 7, 8 | the paper | paper/ifrs18-paper.md |
 | 8 | *Agentic AI for Business, Graded Assignment 1: IFRS 18 Transition — Brief and Rubric*, v1.3 | ICAP | November 2026 | pp. 5–7 | ICAP assignment brief, pp. 5–7 | provided by the course |
 
