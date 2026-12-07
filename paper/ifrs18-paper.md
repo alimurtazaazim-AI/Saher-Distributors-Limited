@@ -3,7 +3,7 @@
 **To:** Chief Financial Officer, Saher Distributors Limited
 **From:** Financial Reporting
 **Date:** December 2026
-**Status:** Draft 3 for discussion
+**Status:** Draft 4 for discussion
 
 > Saher Distributors Limited is fictional. All Saher figures are Rs million, taken from the fact sheet for the year ended 30 June 2026 (ICAP assignment brief, pp. 5–7). Figures marked *illustrative* are my own assumptions.
 
@@ -58,7 +58,7 @@ Income and expenses fall into five categories: operating, investing, financing, 
 | Dividends from listed shares | 40 | Investing | Investment generating a return independently (IFRS 18.53(c), 54) |
 | Gain on disposal of delivery vehicles | 30 | Operating | Vehicles work together with Saher's other resources, so they fall outside 53(c) and into the residual (IFRS 18.52–53) |
 | Scrap sales | 100 | Operating | Residual (IFRS 18.52) |
-| WPPF and WWF | (70) | Operating | The income taxes category holds only IAS 12 tax (IFRS 18.67). IAS 12 taxes are based on taxable profits (IAS 12.2, 12.5), and WPPF and WWF are deductible allowances in computing taxable income (Income Tax Ordinance 2001, ss. 60A–60B, p. 112). The IFRS Interpretations Committee's tentative agenda decision says charges outside IAS 12 cannot go in the income tax line or category (IFRIC tentative agenda decision, Nov 2025). The IASB's proposed amendment would move only charges imposed as a direct substitute for income tax (IASB decisions, July 2026); WPPF and WWF are paid in addition to income tax. So they are operating (IFRS 18.52) |
+| WPPF and WWF | (70) | Operating | The income taxes category holds only IAS 12 tax (IFRS 18.67). IAS 12 taxes are based on taxable profits (IAS 12.2, 12.5), and WPPF and WWF are deductible allowances in computing taxable income (Income Tax Ordinance 2001, ss. 60A–60B, p. 112). The IFRS Interpretations Committee concluded that charges outside IAS 12 cannot go in the income tax line or category (IFRIC tentative agenda decision, Nov 2025). The Committee finalised that decision in March 2026 (IASB staff paper AP12A, July 2026, para 7). The IASB then deferred its own decision on it and chose to amend IFRS 18 instead (IASB staff paper AP12, June 2026, para 2). The IASB's proposed amendment would move only charges imposed as a direct substitute for income tax (IASB decisions, July 2026); WPPF and WWF are paid in addition to income tax. So they are operating (IFRS 18.52) |
 | Exchange loss on foreign supplier payable | (25) | Operating | Follows the trade payable (IFRS 18.B65) |
 | Interest on running finance and term loan | (350) | Financing | Liability that involves only the raising of finance (IFRS 18.59(a), 60) |
 | Interest on lease liabilities | (60) | Financing | Lease liability is an "other" liability (IFRS 18.B53); its IFRS 16 interest is financing (IFRS 18.59(b), 61, B54(c)) |
@@ -201,6 +201,7 @@ Each source below was opened and checked on 7 December 2026. In the body, source
 | 2 | *IAS 7 Statement of Cash Flows* (as amended by IFRS 18) | IFRS Foundation / IASB | 2026 issued version | paras 18(b), 20, 33A, 34A | IAS 7.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ias7.html |
 | 3 | *IAS 12 Income Taxes* | IFRS Foundation / IASB | 2024 issued version | paras 2, 5 | IAS 12.[para] | https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2024/issued/ias12.html |
 | 4 | *Presentation of Taxes or Other Charges that are Not Income Taxes within the Scope of IAS 12 (IFRS 18)*, tentative agenda decision | IFRS Interpretations Committee | IFRIC Update, November 2025 | Agenda decision text | IFRIC tentative agenda decision, Nov 2025 | https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/tad-and-cls/ |
+| 4a | IASB staff papers: *AP12A Cover paper* (July 2026) and *AP12 Background, effects analysis and questions for the IASB* (June 2026), project "Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12 (IFRS 18)" | IFRS Foundation / IASB staff | June and July 2026 | AP12A para 7; AP12 para 2 | IASB staff paper AP12A, July 2026, para 7; IASB staff paper AP12, June 2026, para 2 | https://www.ifrs.org/content/dam/ifrs/meetings/2026/july/iasb/ap12a-cover-paper.pdf ; https://www.ifrs.org/content/dam/ifrs/meetings/2026/june/iasb/ap12-background-effects-analysis-questions-for-iasb.pdf |
 | 5 | *IASB decisions: July 2026 meeting*, "Presentation of specific tax charges in IFRS 18", and the project page | IFRS Foundation / IASB | 22 July 2026; project page as at 7 Dec 2026 | Section "Presentation of specific tax charges in IFRS 18"; project status | IASB decisions, July 2026 | https://www.ifrs.org/news-and-events/news/2026/07/iasb-decisions-july-2026/ ; https://www.ifrs.org/projects/work-plan/presentation-taxes-other-changes-not-income-taxes-scope-ias-12-ifrs-18/ |
 | 6 | *IFRS 18: Subtotals and categories*, webinar slides | IFRS Foundation | May–June 2024 | slides 6, 7 | IASB webinar slides, slide [n] | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-18/subtotals-and-categories-webinar-slides.pdf |
 | 7 | *Use of IFRS Accounting Standards by jurisdiction: Pakistan* | IFRS Foundation | Profile updated 11 July 2024 | "Relevant jurisdictional authority" section | IFRS Foundation, Pakistan jurisdictional profile | https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/pakistan/ |
@@ -215,7 +216,7 @@ Each source below was opened and checked on 7 December 2026. In the body, source
 
 1. **Early application in Pakistan.** The S.R.O. says nothing about it. Whether a listed company may adopt early needs confirmation from SECP or legal counsel.
 2. **ICAP written guidance.** I found no ICAP technical release, circular or Q&A on applying IFRS 18, only CPD sessions. If ICAP issues guidance before FY2028, it should be read against this paper.
-3. **Non-income taxes: final position.** The Committee's November 2025 decision is tentative. The IASB's proposed amendment was expected as an exposure draft in Q4 2026, and the project page did not show it published as at 7 December 2026. The WPPF/WWF conclusion should be re-checked when the amendment is final. My view that WPPF and WWF are not a "direct substitute" for income tax is a judgement.
+3. **Non-income taxes: final position.** The Committee finalised its decision in March 2026, but the IASB deferred its decision on it and is proposing an amendment to IFRS 18 instead. The exposure draft was expected in Q4 2026, and the project page did not show it published as at 7 December 2026. The WPPF/WWF conclusion should be re-checked when the amendment is final. My view that WPPF and WWF are not a "direct substitute" for income tax is a judgement.
 4. **IAS 12.5 wording.** The IFRS website blocked automated access to IAS 12. I checked paragraph 5 against AASB 112, the Australian standard based on IAS 12 (complying with AASB 112 means complying with IAS 12), and against a World Bank training slide that cites IAS 12.2, 12.5 and 12.6. Paragraph 2 was checked on the IFRS site.
 5. **Income Tax Ordinance, page 112.** The page comes from the contents list of the 2022 FBR edition. I did not read the text of sections 60A–60B.
 6. **"EBITDA" label for the IFRS 18.118(b) subtotal.** I found no authoritative source on whether this subtotal can be labelled "EBITDA" and stay outside the MPM rules. Labels must be faithful (IFRS 18.43); confirm with the auditors.
@@ -297,6 +298,13 @@ The extracts below are short summaries in my own words of what each cited paragr
 | Location | Extract (summary) | Used in section |
 |---|---|---|
 | Agenda decision text | Applying IFRS 18, taxes or other charges that are not tax expense or income under IAS 12 may not be presented in the "income tax expense or income" line (IFRS 18.75(a)(iv)) or in the income taxes category, which holds only IAS 12 tax (IFRS 18.67). An entity may add line items or subtotals where IFRS 18.24 requires. The Committee did not add a standard-setting project. Comments were invited until 6 February 2026. | 4.1 |
+
+### 4a — IASB staff papers on non-income taxes (June and July 2026)
+
+| Location | Extract (summary) | Used in section |
+|---|---|---|
+| AP12A (July 2026), para 7 | At its March 2026 meeting, the Committee decided to finalise the agenda decision on taxes or other charges that are not tax expense or tax income under IAS 12 (IFRS 18), together with updates to two related agenda decisions. | 4.1, Could not verify |
+| AP12 (June 2026), para 2 | The IASB deferred a decision on the agenda decisions and instead decided to explore amending IFRS 18, so that certain non-income tax charges could be classified in the income taxes category. | 4.1, Could not verify |
 
 ### 5 — IASB decisions, July 2026, and project page
 
